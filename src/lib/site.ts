@@ -65,6 +65,7 @@ export const NAV: NavItem[] = [
       { label: 'Schedule', path: 'attend/schedule' },
       { label: 'Speakers', path: 'attend/speakers' },
       { label: 'Accepted Papers', path: 'attend/accepted-papers' },
+      { label: 'Posters', path: 'attend/posters' },
       { label: 'Research Roundtables', path: 'attend/research-roundtables' },
       { label: 'Plan Your Visit', path: 'attend/plan-your-visit' },
     ],

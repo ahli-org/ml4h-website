@@ -1,0 +1,264 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Hero from '../../components/Hero.astro';
+import papers from '../../data/accepted-papers.json';
+import { url } from '../../lib/site';
+
+type Paper = { track: string; title: string; authors: string; url?: string; poster?: string };
+
+// Thumbnails live in public/posters/<drive-id>.jpg; `poster` holds the full-size Drive link.
+const BASE = import.meta.env.BASE_URL;
+const driveId = (link: string) => link.match(/\/d\/([\w-]+)/)?.[1] ?? '';
+const trackLabel = (t: string) => (t.startsWith('proceedings') ? 'Proceedings' : t.startsWith('findings') ? 'Findings' : 'Demo');
+
+const withPoster = (papers as Paper[]).filter((p) => p.poster);
+const pick = (...tracks: string[]) =>
+  withPoster
+    .filter((p) => tracks.includes(p.track))
+    .sort((a, b) => a.title.localeCompare(b.title))
+    .map((p) => ({ ...p, thumb: `${BASE}posters/${driveId(p.poster!)}.jpg` }));
+
+// Same grouping as the Accepted Papers page; empty sections are skipped.
+const sections = [
+  { id: 'spotlights', title: 'Spotlights', eyebrow: 'Proceedings & Findings', posters: pick('proceedings-spotlight', 'findings-spotlight'), showTrack: true },
+  { id: 'proceedings', title: 'Proceedings Track', eyebrow: 'Archival', posters: pick('proceedings-poster') },
+  { id: 'findings', title: 'Findings Track', eyebrow: 'Non-archival', posters: pick('findings-poster') },
+  { id: 'demos', title: 'Demonstrations', eyebrow: 'Demos', posters: pick('demo', 'demo-poster') },
+].filter((s) => s.posters.length > 0);
+
+// Flat list in display order; the lightbox indexes into it.
+const posters = sections.flatMap((s) => s.posters);
+const offsets = sections.map((_, i) => sections.slice(0, i).reduce((n, s) => n + s.posters.length, 0));
+---
+<BaseLayout title="Posters">
+  <Hero
+    eyebrow="Attend · Posters"
+    title="Posters"
+    lead={`Posters shared by ${posters.length} authors of accepted papers. Click a poster to enlarge it.`}
+  />
+
+  <section class="section">
+    <div class="wrap wrap--wide">
+      <p class="pg-note">
+        Looking for the full list? See all <a href={url('attend/accepted-papers')}>accepted papers</a>.
+      </p>
+      <label class="pg-search">
+        <span class="visually-hidden">Filter posters by title or author</span>
+        <input type="search" id="pg-filter" placeholder="Filter by title or author…" autocomplete="off" />
+      </label>
+      <nav class="pg-jump" aria-label="Jump to section">
+        {sections.map((s) => (
+          <a href={`#${s.id}`}>{s.title} <span>({s.posters.length})</span></a>
+        ))}
+      </nav>
+      <p class="pg-empty" id="pg-empty" hidden>No posters match your filter.</p>
+    </div>
+  </section>
+
+  {sections.map((s, si) => (
+  <section class="section pg-section" id={s.id}>
+    <div class="wrap wrap--wide">
+      <p class="eyebrow">{s.eyebrow}</p>
+      <h2>{s.title}</h2>
+      <ul class="pg-grid">
+        {s.posters.map((p, i) => (
+          <li class="pg-card" data-search={`${p.title} ${p.authors}`.toLowerCase()}>
+            <button
+              type="button"
+              class="pg-thumb"
+              data-index={offsets[si] + i}
+              aria-label={`Enlarge poster: ${p.title}`}
+            >
+              <img src={p.thumb} alt={`Poster for "${p.title}"`} loading="lazy" decoding="async" width="600" height="900" />
+            </button>
+            <div class="pg-body">
+              {s.showTrack && <p class="pg-track">{trackLabel(p.track)} track</p>}
+              <p class="pg-title">{p.title}</p>
+              <p class="pg-authors">{p.authors}</p>
+              <div class="pg-links">
+                {p.url && <a class="pg-link" href={p.url} rel="noopener" target="_blank">Paper</a>}
+                <a class="pg-link" href={p.poster} rel="noopener" target="_blank">Full size</a>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  ))}
+
+  <dialog class="pg-dialog" id="pg-dialog" aria-label="Poster viewer">
+    <div class="pg-dialog-bar">
+      <p class="pg-dialog-title" id="pg-dialog-title"></p>
+      <div class="pg-dialog-actions">
+        <a class="pg-link" id="pg-dialog-paper" rel="noopener" target="_blank">Paper</a>
+        <a class="pg-link" id="pg-dialog-full" rel="noopener" target="_blank">Full size</a>
+        <button type="button" class="pg-close" id="pg-dialog-close" aria-label="Close">✕</button>
+      </div>
+    </div>
+    <div class="pg-dialog-stage">
+      <button type="button" class="pg-nav pg-prev" id="pg-prev" aria-label="Previous poster">‹</button>
+      <img id="pg-dialog-img" alt="" />
+      <button type="button" class="pg-nav pg-next" id="pg-next" aria-label="Next poster">›</button>
+    </div>
+  </dialog>
+
+  <script is:inline type="application/json" id="pg-data" set:html={JSON.stringify(posters.map((p) => ({ title: p.title, thumb: p.thumb, poster: p.poster, url: p.url ?? null })))}></script>
+</BaseLayout>
+
+<style>
+  .pg-note { color: var(--ink-soft); margin-top: 0; }
+  .pg-search input {
+    width: 100%; padding: .6rem .8rem; font: inherit;
+    border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--ink);
+  }
+  .pg-search input:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
+  .pg-empty { color: var(--ink-soft); margin-top: 1rem; }
+  .pg-card[hidden], .pg-section[hidden], .pg-empty[hidden] { display: none; }
+  .pg-section { scroll-margin-top: 1rem; }
+  .pg-jump { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 1rem; }
+  .pg-jump a { font-weight: 600; text-decoration: none; }
+  .pg-jump a:hover { text-decoration: underline; }
+  .pg-jump span { font-weight: 400; color: var(--ink-faint); }
+
+  .pg-grid {
+    list-style: none; padding: 0; margin: 1.25rem 0 0;
+    /* ~13rem min card: 4 across on wide desktops, 3 on laptops/tablets; phones get 2 (below). */
+    display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  }
+  .pg-card {
+    display: flex; flex-direction: column; margin: 0;
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+  }
+  .pg-thumb {
+    display: block; padding: 0; border: 0; cursor: zoom-in; background: #f3f4f7;
+    aspect-ratio: 2 / 3; overflow: hidden;
+  }
+  .pg-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform .25s; }
+  .pg-thumb:hover img, .pg-thumb:focus-visible img { transform: scale(1.03); }
+  .pg-thumb:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+  .pg-body { padding: .8rem .9rem 1rem; display: flex; flex-direction: column; gap: .3rem; flex: 1; }
+  .pg-body p { margin: 0; }
+  .pg-track {
+    font-size: .7rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-faint);
+  }
+  .pg-title { font-weight: 600; font-size: .95rem; line-height: 1.35; color: var(--ink); }
+  .pg-authors {
+    font-size: .85rem; color: var(--ink-soft);
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .pg-links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; padding-top: .5rem; }
+  .pg-link {
+    display: inline-block; padding: .25rem .75rem; font-size: .82rem; font-weight: 600;
+    border: 1px solid var(--blue); border-radius: 999px; color: var(--blue); text-decoration: none;
+  }
+  .pg-link:hover { background: var(--blue); color: #fff; }
+
+  .pg-dialog {
+    width: min(96vw, 1100px); height: 94vh; max-height: 94vh; padding: 0;
+    border: 0; border-radius: 10px; background: var(--card); color: var(--ink);
+  }
+  .pg-dialog[open] { display: flex; flex-direction: column; }
+  .pg-dialog::backdrop { background: rgba(10, 14, 30, .75); }
+  .pg-dialog-bar {
+    display: flex; align-items: center; gap: 1rem; padding: .7rem 1rem; border-bottom: 1px solid var(--line);
+  }
+  .pg-dialog-title { margin: 0; flex: 1; font-weight: 600; font-size: .95rem; }
+  .pg-dialog-actions { display: flex; align-items: center; gap: .5rem; flex: 0 0 auto; }
+  .pg-dialog-actions .pg-link[hidden] { display: none; }
+  .pg-close {
+    border: 0; background: none; font-size: 1.2rem; cursor: pointer; color: var(--ink-soft); padding: .2rem .4rem;
+  }
+  .pg-dialog-stage {
+    position: relative; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+    background: #f3f4f7; padding: .75rem 3rem;
+  }
+  .pg-dialog-stage img { max-width: 100%; max-height: 100%; object-fit: contain; box-shadow: 0 4px 20px rgba(0,0,0,.15); }
+  .pg-nav {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--line);
+    background: var(--card); color: var(--ink); font-size: 1.5rem; line-height: 1; cursor: pointer;
+  }
+  .pg-nav:hover { border-color: var(--blue); color: var(--blue); }
+  .pg-prev { left: .5rem; }
+  .pg-next { right: .5rem; }
+  @media (max-width: 640px) {
+    .pg-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+    .pg-body { padding: .6rem .65rem .75rem; }
+    .pg-title { font-size: .85rem; }
+    .pg-authors { font-size: .78rem; }
+    .pg-link { padding: .2rem .6rem; font-size: .75rem; }
+    .pg-dialog-bar { flex-wrap: wrap; }
+    .pg-dialog-stage { padding: .5rem; }
+    .pg-nav { top: auto; bottom: .75rem; transform: none; }
+  }
+  .visually-hidden {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+</style>
+
+<script>
+  type Item = { title: string; thumb: string; poster: string; url: string | null };
+  const data: Item[] = JSON.parse(document.getElementById('pg-data')?.textContent ?? '[]');
+
+  // Filter
+  const input = document.getElementById('pg-filter') as HTMLInputElement | null;
+  const empty = document.getElementById('pg-empty');
+  const cards = Array.from(document.querySelectorAll<HTMLElement>('.pg-card'));
+  const sections = Array.from(document.querySelectorAll<HTMLElement>('.pg-section'));
+  input?.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase();
+    let total = 0;
+    for (const sec of sections) {
+      let shown = 0;
+      sec.querySelectorAll<HTMLElement>('.pg-card').forEach((c) => {
+        const match = !q || (c.dataset.search ?? '').includes(q);
+        c.hidden = !match;
+        if (match) shown++;
+      });
+      sec.hidden = shown === 0;
+      total += shown;
+    }
+    if (empty) empty.hidden = total > 0;
+  });
+
+  // Lightbox
+  const dialog = document.getElementById('pg-dialog') as HTMLDialogElement;
+  const img = document.getElementById('pg-dialog-img') as HTMLImageElement;
+  const title = document.getElementById('pg-dialog-title')!;
+  const paper = document.getElementById('pg-dialog-paper') as HTMLAnchorElement;
+  const full = document.getElementById('pg-dialog-full') as HTMLAnchorElement;
+  let current = 0;
+
+  const visible = () =>
+    cards.filter((c) => !c.hidden).map((c) => Number(c.querySelector<HTMLElement>('.pg-thumb')!.dataset.index));
+
+  function show(i: number) {
+    current = i;
+    const d = data[i];
+    img.src = d.thumb;
+    img.alt = `Poster for "${d.title}"`;
+    title.textContent = d.title;
+    full.href = d.poster;
+    paper.hidden = !d.url;
+    if (d.url) paper.href = d.url;
+  }
+  function step(dir: number) {
+    const list = visible();
+    const pos = list.indexOf(current);
+    if (list.length) show(list[(pos + dir + list.length) % list.length]);
+  }
+
+  document.querySelectorAll<HTMLElement>('.pg-thumb').forEach((b) =>
+    b.addEventListener('click', () => { show(Number(b.dataset.index)); dialog.showModal(); }),
+  );
+  document.getElementById('pg-prev')?.addEventListener('click', () => step(-1));
+  document.getElementById('pg-next')?.addEventListener('click', () => step(1));
+  document.getElementById('pg-dialog-close')?.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') step(-1);
+    if (e.key === 'ArrowRight') step(1);
+  });
+</script>

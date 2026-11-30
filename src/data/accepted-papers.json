@@ -2,7 +2,8 @@
   {
     "track": "findings-poster",
     "title": "Executable but Wrong: ODIN, an OMOP Deterministic INspector for LLM-Generated Clinical SQL",
-    "authors": "Shihao Shenzhang, Niko Möller-Grell, Richard Dobson, Vishnu Vardhan Chandrabalan"
+    "authors": "Shihao Shenzhang, Niko Möller-Grell, Richard Dobson, Vishnu Vardhan Chandrabalan",
+    "poster": "https://drive.google.com/file/d/1TGZHlSlnl8jFQzXW6fYJNChThaZqYRnq/view"
   },
   {
     "track": "findings-poster",
@@ -17,7 +18,8 @@
   {
     "track": "findings-poster",
     "title": "Cross-System Reuse of an EHR Foundation Model for Prediabetes Trajectory Phenotyping",
-    "authors": "Aojia Li, Ekaterina Zilonova, Christian Kruse, Sanjana Srinivasan, Harriet Larvin, Marie Stampe Ostenfeld, Goutham Atla, Marie Lisandra Zepeda Mendoza, Kristine Højgaard Allin"
+    "authors": "Aojia Li, Ekaterina Zilonova, Christian Kruse, Sanjana Srinivasan, Harriet Larvin, Marie Stampe Ostenfeld, Goutham Atla, Marie Lisandra Zepeda Mendoza, Kristine Højgaard Allin",
+    "poster": "https://drive.google.com/file/d/1IYkmHIPNoqJ9ap9zjaMxg_xxkbfKlcXR/view"
   },
   {
     "track": "findings-poster",
@@ -87,12 +89,14 @@
   {
     "track": "findings-poster",
     "title": "When Do Richer EHR Graphs Help? Representation, Architecture, and Task",
-    "authors": "Ismail Hatim, Guillaume Lachaud, Yanlei DIAO, Benoît Gallix"
+    "authors": "Ismail Hatim, Guillaume Lachaud, Yanlei DIAO, Benoît Gallix",
+    "poster": "https://drive.google.com/file/d/1QRDsF4jFeV9oSyqRuYmeOIdbgbs8LWJB/view"
   },
   {
     "track": "findings-poster",
     "title": "Leakage-Safe Auditing of Attribution-Driven Data Curation in Medical Imaging",
-    "authors": "Malay Phadke, Akshay Gokhale"
+    "authors": "Malay Phadke, Akshay Gokhale",
+    "poster": "https://drive.google.com/file/d/1fnenrs-heLOB8QxCmfTIX8eRleu9pMS0/view"
   },
   {
     "track": "findings-poster",
@@ -103,7 +107,8 @@
     "track": "findings-poster",
     "title": "GlucoAgent: Personalized Glucose Forecasting from Multimodal Personal Context",
     "authors": "Xingzhi Sun, Hyo Jin Kim, Zhiyuan Wang, Hao Chen",
-    "url": "https://openreview.net/forum?id=FkuJSCQQ3G"
+    "url": "https://openreview.net/forum?id=FkuJSCQQ3G",
+    "poster": "https://drive.google.com/file/d/11_E1oEq2vZ7VRl1Nv7BQWUM_c8_mMXiC/view"
   },
   {
     "track": "findings-poster",
@@ -115,13 +120,15 @@
     "track": "findings-poster",
     "title": "Auditing Identity Noise and Linkage Degradation at National Scale: From National Bias Measurement to Downstream Clinical Distortion",
     "authors": "João Luis Reis Freitas, Leonardo Dexheimer da Silva, Felipe Matias Berg, Nelson Wolosker",
-    "url": "https://openreview.net/forum?id=hifdoewVzN"
+    "url": "https://openreview.net/forum?id=hifdoewVzN",
+    "poster": "https://drive.google.com/file/d/1-Qk_9_EUh96s769JEu4gm5vRO5wQo2hj/view"
   },
   {
     "track": "proceedings-poster",
     "title": "Separating Reasoning from Execution: A Tool-Mediated Agentic Framework for NL2SQL and Cohort Construction on OMOP CDM",
     "authors": "Niko Möller-Grell, Shihao Shenzhang, Zhangshu Joshua Jiang, Richard Dobson, Vishnu V Chandrabalan",
-    "url": "https://openreview.net/forum?id=JqNpefTkn6"
+    "url": "https://openreview.net/forum?id=JqNpefTkn6",
+    "poster": "https://drive.google.com/file/d/1GLVa9atuoDCDF0AgyoAj2-BXbag8euea/view"
   },
   {
     "track": "proceedings-poster",
@@ -139,19 +146,22 @@
     "track": "proceedings-poster",
     "title": "Surrogate Substitution Preserves PHI Detectability: A Multi-Detector Equivalence Study",
     "authors": "Qiming Bao, Jia Hui Feng, Kim Chester V. Eugenio, Meng Fon",
-    "url": "https://openreview.net/forum?id=KYUHXphr9e"
+    "url": "https://openreview.net/forum?id=KYUHXphr9e",
+    "poster": "https://drive.google.com/file/d/1x64mO8ymXbYFgUCQTXmLzmwycoaMZVbv/view"
   },
   {
     "track": "findings-poster",
     "title": "Which Perturbation Reveals Errors in Black-Box Medical Vision-Language Models?",
     "authors": "Baishali Chaudhury, Mohamed Zaid, Jae Oh Woo",
-    "url": "https://openreview.net/forum?id=5E8njN9SJ0"
+    "url": "https://openreview.net/forum?id=5E8njN9SJ0",
+    "poster": "https://drive.google.com/file/d/1ge__gd4X5t2bFH_Nb_yRQnDX6m5yKRc3/view"
   },
   {
     "track": "proceedings-spotlight",
     "title": "Selective Linkage Precision for Released Medical Vision-Language Models",
     "authors": "Soroosh Tayebi Arasteh, Mahshad Lotfinia, Sven Nebelung, Daniel Truhn",
-    "url": "https://openreview.net/forum?id=km5Q2nKXH5"
+    "url": "https://openreview.net/forum?id=km5Q2nKXH5",
+    "poster": "https://drive.google.com/file/d/1vCITFWItBEsFDCxzMtuGZzUirpzdPJyf/view"
   },
   {
     "track": "proceedings-poster",
@@ -175,7 +185,8 @@
     "track": "proceedings-poster",
     "title": "Explanations that Transfer: Interpreting Medical Retrieval with Sparse AutoEncoders",
     "authors": "Diane Bouchacourt, Gaëtan Brison",
-    "url": "https://openreview.net/forum?id=DsOZ2Fn67O"
+    "url": "https://openreview.net/forum?id=DsOZ2Fn67O",
+    "poster": "https://drive.google.com/file/d/1SDD8vch8gBKpEQClGE9AZpXSUGa6e2uQ/view"
   },
   {
     "track": "proceedings-poster",
@@ -199,7 +210,8 @@
     "track": "proceedings-poster",
     "title": "AegisVox: Factorized Privacy and Clinical Preservation for Long-Form Speech",
     "authors": "Praphul Singh, Akshat Agarwal, Ratul Ghosh, Aashna Devang Kanuga, Devashish Khatwani, Anurag Dwarakanath, Sri Gadde, Krishnaram Kenthapadi",
-    "url": "https://openreview.net/forum?id=DwYDkDPZbE"
+    "url": "https://openreview.net/forum?id=DwYDkDPZbE",
+    "poster": "https://drive.google.com/file/d/1a6EwEYxUUkdyQ1xKuYegPmF_3cFUT2d-/view"
   },
   {
     "track": "findings-poster",
@@ -217,13 +229,15 @@
     "track": "proceedings-poster",
     "title": "A Simple LightGBM Baseline Beats Most Deep Learning Methods for Structured EHR Prediction",
     "authors": "Ethan Steinberg, Haroun Ahmed, Michael Wornow",
-    "url": "https://openreview.net/forum?id=aC4vidBsiC"
+    "url": "https://openreview.net/forum?id=aC4vidBsiC",
+    "poster": "https://drive.google.com/file/d/10pO_rvbOT4i8ibfb5vEF3r8f5xXpyX1U/view"
   },
   {
     "track": "proceedings-poster",
     "title": "Reinforcement Learning over Patient Trajectories for Clinical Reasoning in EHR Foundation Models",
     "authors": "Yuxin Xiao, Sheng Zhang, Chandan Singh, Tristan Naumann, Hoifung Poon, Jianfeng Gao, Xiaodong Liu",
-    "url": "https://openreview.net/forum?id=vfsZrkbZ6v"
+    "url": "https://openreview.net/forum?id=vfsZrkbZ6v",
+    "poster": "https://drive.google.com/file/d/1mEO6-MDg-MHMC9iqwFdVoQ1SCsOMyqlP/view"
   },
   {
     "track": "proceedings-poster",
@@ -277,7 +291,8 @@
     "track": "findings-poster",
     "title": "Does LLM Loneliness Detection Align with Expert Evidence?",
     "authors": "Ahhyun Yuh, Hyonyoung Choi, Wenqian Ye, Christin Iroegbu, Lea Ann Matura, George Demiris, Oleg Sokolsky, Insup Lee",
-    "url": "https://openreview.net/forum?id=hoBQev5xB0"
+    "url": "https://openreview.net/forum?id=hoBQev5xB0",
+    "poster": "https://drive.google.com/file/d/1Y-LwMj0Cj-a4UNvs60xga01y3jtOQ2Xz/view"
   },
   {
     "track": "findings-poster",
@@ -295,19 +310,22 @@
     "track": "findings-poster",
     "title": "Certify, Report, or Refuse: Harm-Constrained Conformal Prediction for Clinical Actions",
     "authors": "Zhiyuan Li, Lequan Yu",
-    "url": "https://openreview.net/forum?id=ODOW4oVFqx"
+    "url": "https://openreview.net/forum?id=ODOW4oVFqx",
+    "poster": "https://drive.google.com/file/d/13rJePUECcmpcd3YWiFCpI3LWB4aI_S4k/view"
   },
   {
     "track": "proceedings-poster",
     "title": "Who Benefits from Telemonitoring? Uplift Modelling of a Nationwide Home Blood Pressure Monitoring Programme",
     "authors": "Connie Kou",
-    "url": "https://openreview.net/forum?id=kwFYIAzqlk"
+    "url": "https://openreview.net/forum?id=kwFYIAzqlk",
+    "poster": "https://drive.google.com/file/d/14ZsVrDmEXtI3hcprmocGeKJSjytkTdFp/view"
   },
   {
     "track": "findings-poster",
     "title": "Evaluating Ambient Clinical Scribes in India: The Need for Multilingual Real-World Clinical Conversation Data",
     "authors": "Siddharth D Jaiswal, Krithi Shailya, ashish makani, Suvrankar Datta, Sunayana Sitaram, Mohit Jain",
-    "url": "https://openreview.net/forum?id=KKmTHXUpNM"
+    "url": "https://openreview.net/forum?id=KKmTHXUpNM",
+    "poster": "https://drive.google.com/file/d/1pBhtodgSpCnIR100GUIkKkLQGGnEFPDO/view"
   },
   {
     "track": "proceedings-poster",
@@ -319,7 +337,8 @@
     "track": "findings-poster",
     "title": "Multicenter Evaluation of Causal Machine Learning Models for Estimating the Effect of Early Continuous Renal Replacement Therapy on In-Hospital Mortality",
     "authors": "Minkyu Kim, Dohyun-Kim, Seunghun Choi, Hyunwon Lee, Tae-Hoon Kim, Jinkyeong Park, Hyun-Soo Choi",
-    "url": "https://openreview.net/forum?id=V7JvO8RVoh"
+    "url": "https://openreview.net/forum?id=V7JvO8RVoh",
+    "poster": "https://drive.google.com/file/d/1wr3MM-Hvroz_6cJlt2QMDpY9Ib7JvuYb/view"
   },
   {
     "track": "proceedings-poster",
@@ -337,7 +356,8 @@
     "track": "proceedings-poster",
     "title": "UltraBench 2: Towards Robust Evaluation of Vision Foundation Models on Ultrasound",
     "authors": "Ashwath Radhachandran, Adam Tupper, Christian Gagné, William Speier",
-    "url": "https://openreview.net/forum?id=PlRcR3TAJu"
+    "url": "https://openreview.net/forum?id=PlRcR3TAJu",
+    "poster": "https://drive.google.com/file/d/1tSwKwYNuREVsvNNsuYmFiRuB1-5PiQDl/view"
   },
   {
     "track": "proceedings-poster",
@@ -349,37 +369,43 @@
     "track": "proceedings-poster",
     "title": "Mammography Foundation Models for Opportunistic Prediction of Major Adverse Cardiovascular Events",
     "authors": "Paula Feldman, Nusrat Binta Nizam, Sunwoo Kwak, Batuhan K. Karaman, Katerina Dodelzon, Mert R. Sabuncu",
-    "url": "https://openreview.net/forum?id=WB0uFOAj4k"
+    "url": "https://openreview.net/forum?id=WB0uFOAj4k",
+    "poster": "https://drive.google.com/file/d/1QzAYkkngmXSytMNkCjgRvEgAizhf9Yu6/view"
   },
   {
     "track": "proceedings-poster",
     "title": "Image-conditioned diffusion preserves latent physiological signals and enables cross-site transfer of synthetic medical images",
     "authors": "Doron Yaya-Stupp, Guy Lutsker, Or Spiegel Yerushalmi, Eran Segal",
-    "url": "https://openreview.net/forum?id=CZ0TK5ePFw"
+    "url": "https://openreview.net/forum?id=CZ0TK5ePFw",
+    "poster": "https://drive.google.com/file/d/1klgVEuzEFHUYuPbztxhHKI2PzPWd0gXR/view"
   },
   {
     "track": "findings-poster",
     "title": "Predicting days alive and out of hospital using ordinal-binning gradient boosting regression",
     "authors": "Mathias W. Roesler, Luke Boyle, Leo Yan Li-Han, Cameron Wells, Chris Varghese",
-    "url": "https://openreview.net/forum?id=LmevlFfnVv"
+    "url": "https://openreview.net/forum?id=LmevlFfnVv",
+    "poster": "https://drive.google.com/file/d/1OTa0pxz1qCZ0LfR3VwE_1rRjXL92eNSk/view"
   },
   {
     "track": "proceedings-poster",
     "title": "CAKGI: Context-Aware Kernel-Guided Imputation for Improving Data Quality",
     "authors": "Vaibhav Gupta, Simon Burbach, Beyza Cinar, Maria Maleshkova",
-    "url": "https://openreview.net/forum?id=Pxjks6gwFV"
+    "url": "https://openreview.net/forum?id=Pxjks6gwFV",
+    "poster": "https://drive.google.com/file/d/12l6mtYe86EK0IMpMqp-1sSGC1dHNfWwa/view"
   },
   {
     "track": "findings-poster",
     "title": "Beyond Rigid Guidelines: Learning the Nuance of Real-World Breast Cancer Imaging Surveillance",
     "authors": "Hanqi Chen, Anthony Girard, Arsh Shah, Rou-Zhen Chen, Winnie Lau, Ravi B Parikh, Paramita Chatterjee, Shengpu Tang",
-    "url": "https://openreview.net/forum?id=gajq2UjjCa"
+    "url": "https://openreview.net/forum?id=gajq2UjjCa",
+    "poster": "https://drive.google.com/file/d/1KFvJ9R50xkDsp5vb71ZLa6cFxzsZKQUG/view"
   },
   {
     "track": "findings-poster",
     "title": "Measuring What Matters: Introducing LLM-as-a-Judge Metrics for Ambient Medical AI Scribe",
     "authors": "Trung-Hieu Hoang, Ernest Lim, Matthew Thompson, Xincheng Tan, Priya Gupta, Ines Mezerreg, Xiang Ji, Michael A. Sanchez, Yossi Matias, Avinatan Hassidim, Dale R Webster, Jacqueline Barr, Quang Duong, Yun Liu",
-    "url": "https://openreview.net/forum?id=pqhskpDh63"
+    "url": "https://openreview.net/forum?id=pqhskpDh63",
+    "poster": "https://drive.google.com/file/d/1-P0mMv4wUkT1W2MjHR0kp0AO6MqzrGh_/view"
   },
   {
     "track": "proceedings-poster",
@@ -409,13 +435,15 @@
     "track": "findings-poster",
     "title": "Multi-View Factor Blocks as a Front End for MLLM-Based Multimodal Causal Discovery",
     "authors": "Hyunwon Lee, Seunghun Choi, Minkyu Kim, Hyun-Soo Choi",
-    "url": "https://openreview.net/forum?id=ytJnOCpyCw"
+    "url": "https://openreview.net/forum?id=ytJnOCpyCw",
+    "poster": "https://drive.google.com/file/d/1enVpKQAFVKeTRKmjklIGVHkxcorH5d3E/view"
   },
   {
     "track": "proceedings-poster",
     "title": "Guardrail erosion in domain fine-tuned large language models: A paired audit of knowledge-centric abstention in biomedical LLMs",
     "authors": "Stephen Peng, Vineet Jagadeesan Nair, Noah Broestl, Anne Friederike Kleppe, Steven Mills, Adi Zolotov",
-    "url": "https://openreview.net/forum?id=6VtGZLjE8a"
+    "url": "https://openreview.net/forum?id=6VtGZLjE8a",
+    "poster": "https://drive.google.com/file/d/1lB2bVKADO4OQCciZZr9I_Syg_OKtGtvv/view"
   },
   {
     "track": "proceedings-poster",
@@ -433,7 +461,8 @@
     "track": "proceedings-spotlight",
     "title": "Distinguishing Extraction Failures and Clinical Discordance with LLM Uncertainty on Radiology Reports",
     "authors": "Jerjes Aguirre-Chavez, Shant Malkasian, Roshun Sankaran, Brendan T. Crabb, Albert Hsiao",
-    "url": "https://openreview.net/forum?id=YqnctZG8og"
+    "url": "https://openreview.net/forum?id=YqnctZG8og",
+    "poster": "https://drive.google.com/file/d/11Jnrhz1YoZXzp2puTg8_lifT_H6GVje-/view"
   },
   {
     "track": "findings-poster",
@@ -445,7 +474,8 @@
     "track": "findings-poster",
     "title": "Hardly Better Than Binary Cross-Entropy: Imbalance-Aware Losses under Tuned Thresholds in Long-Tailed Chest X-Ray Classification",
     "authors": "Seunghun Choi, Hyunwon Lee, Minkyu Kim, Hyun-Soo Choi",
-    "url": "https://openreview.net/forum?id=0Rtj4OqLxf"
+    "url": "https://openreview.net/forum?id=0Rtj4OqLxf",
+    "poster": "https://drive.google.com/file/d/1CLl3WQ3tQh-zAAyotWyXuqxWi7vRjQ8j/view"
   },
   {
     "track": "proceedings-poster",
@@ -463,7 +493,8 @@
     "track": "proceedings-poster",
     "title": "Patients With Personality: Realistic Patient Simulation through Controlled Diversity and Selective Disclosure",
     "authors": "Moritz Schlager, Friederike Jungmann, Samuel Schmidgall, Philipp Raffler, Franziska Hartl, Eva Wende, Paula Roßmüller, Conrad Ketzer, Matthew Thompson, Justin Anthony Chen, Christina Chen, Avinatan Hassidim, Dale R Webster, Yossi Matias, Yun Liu, Daniel Rueckert, Mike Schaekermann, Paul Hager",
-    "url": "https://openreview.net/forum?id=AYEDrmXtGU"
+    "url": "https://openreview.net/forum?id=AYEDrmXtGU",
+    "poster": "https://drive.google.com/file/d/1DkbgJdXQs6w2BmLpkicFky05Gm7nrCAy/view"
   },
   {
     "track": "proceedings-poster",
@@ -547,7 +578,8 @@
     "track": "findings-spotlight",
     "title": "Views on Race, Ethnicity, and Algorithmic Reform in Medicine: A Multinational Opt-In Survey",
     "authors": "Amin Adibi, Xingyu Le, Emma Pierson, James Allen Diao, Nazafarin Esfandiari, Chris Carlsten, Mohsen Sadatsafavi",
-    "url": "https://openreview.net/forum?id=mf0B7ayKIF"
+    "url": "https://openreview.net/forum?id=mf0B7ayKIF",
+    "poster": "https://drive.google.com/file/d/1tuQl5Us0WaVrqmyN2ZmtTRMOh8g1vbq9/view"
   },
   {
     "track": "proceedings-poster",
@@ -559,7 +591,8 @@
     "track": "findings-poster",
     "title": "Assessing Race-Associated Information in Toe Photoplethysmography Features",
     "authors": "Ava Jean Fascetti, Elsie G. Ross, Edward Wang, Mattheus Ramsis",
-    "url": "https://openreview.net/forum?id=qUBUOn3ece"
+    "url": "https://openreview.net/forum?id=qUBUOn3ece",
+    "poster": "https://drive.google.com/file/d/1ihnYnLodTEPxwy_HEJXh8TUVJ2kNQOgf/view"
   },
   {
     "track": "proceedings-poster",
@@ -571,7 +604,8 @@
     "track": "findings-poster",
     "title": "Metric-Aligned Confidence for Selective Medical Image Segmentation",
     "authors": "Sinian Zhang, Chongwei Chen, Jiandong Chen, Lingjie Su, Rui Zhang, Ramya Korlakai Vinayak, Ju Sun",
-    "url": "https://openreview.net/forum?id=0O5aWafoWR"
+    "url": "https://openreview.net/forum?id=0O5aWafoWR",
+    "poster": "https://drive.google.com/file/d/1QlYFwyIeBHQcsTx5K4608GiPyL7RB0PL/view"
   },
   {
     "track": "findings-poster",
@@ -613,7 +647,8 @@
     "track": "findings-poster",
     "title": "The ML Community Must Operationalize and Evaluate Matrescence as a Construct in Its Own Right",
     "authors": "Nidhi Menon",
-    "url": "https://openreview.net/forum?id=dWtU6xUE5w"
+    "url": "https://openreview.net/forum?id=dWtU6xUE5w",
+    "poster": "https://drive.google.com/file/d/16M2NMkRRMkBq9bUxeCwLhftGmtr6RUb7/view"
   },
   {
     "track": "findings-poster",
@@ -655,31 +690,36 @@
     "track": "proceedings-poster",
     "title": "Prototype Learning from Electronic Health Records for Interpretable Classification of Pregnancy Outcomes",
     "authors": "Ananya Rajagopalan, Yidi Huang, Nia Bhadra-Heintz, Alice Abernathy, Shefali Setia-Verma, Joseph D. Romano",
-    "url": "https://openreview.net/forum?id=9pCPT6JZqq"
+    "url": "https://openreview.net/forum?id=9pCPT6JZqq",
+    "poster": "https://drive.google.com/file/d/1yxdoNv4tSnJWR0MLpsCDsLl8LVMWvBrm/view"
   },
   {
     "track": "proceedings-poster",
     "title": "EHR-Guided PPG Representation Learning with Admission-Adaptive Multimodal Fusion",
     "authors": "Yuxuan Yang, Juntong Ni, Shengpu Tang, Wei Jin",
-    "url": "https://openreview.net/forum?id=yuttk4ObpU"
+    "url": "https://openreview.net/forum?id=yuttk4ObpU",
+    "poster": "https://drive.google.com/file/d/1IbuNH1iI5IhS6ZhdoIbL3IBlIzzW6mmz/view"
   },
   {
     "track": "proceedings-poster",
     "title": "Target Recoverability Under Selective Labels: A Failure Mode in ECG-Based Acute Coronary Syndrome Prediction",
     "authors": "Alexander Marcel Schubert, Anton Håkansson, UC Obermeyer",
-    "url": "https://openreview.net/forum?id=OTOvL1jZ3A"
+    "url": "https://openreview.net/forum?id=OTOvL1jZ3A",
+    "poster": "https://drive.google.com/file/d/1bP1XeIYHrgre0Vj5g99HQgRbMpFFAeh6/view"
   },
   {
     "track": "proceedings-spotlight",
     "title": "ROUNDS: Source-Framed Diagnostic Revision after Multi-Turn Clinical Evidence",
     "authors": "Jinrui Fang, Runhan Chen, Yining Wu, Jiawei Xu, Xu Yang, Jian Yu, Wenqi Shi, Ying Ding, Yuji Zhang",
-    "url": "https://openreview.net/forum?id=YLQFRyWeHh"
+    "url": "https://openreview.net/forum?id=YLQFRyWeHh",
+    "poster": "https://drive.google.com/file/d/1HIUgtPsEai45-dKej3Vb74MoPzz6hiOY/view"
   },
   {
     "track": "findings-poster",
     "title": "Decomposing Clinical Retrieval: What Changes When Per-Concept FHIR Tools Replace a Bulk Record Fetch in a Deployed Multi-Agent Telehealth Service",
     "authors": "Bennett Mountain, Tony Yue Sun, Gunnar Bell, Anqi Lu, Jaisal Friedman, Manan Shah, Michael Shick, Cynthia Liu, Rumana Rashid, RuiJun Chen, Hashem E. Zikry, Cian Owen Hughes",
-    "url": "https://openreview.net/forum?id=bNyB6VPIib"
+    "url": "https://openreview.net/forum?id=bNyB6VPIib",
+    "poster": "https://drive.google.com/file/d/1KbUPavxFl4yV6fY5jHzj7EiaiFXsnNum/view"
   },
   {
     "track": "proceedings-poster",
@@ -697,13 +737,15 @@
     "track": "findings-poster",
     "title": "Seed Sensitivity of Grad-CAM Localization Rankings in Chest X-ray Pneumonia Detection",
     "authors": "Elaine Wynette Wijaya, Nathan Peter, Ryan Varghese, Elizabeth Anne Krupinski",
-    "url": "https://openreview.net/forum?id=yrzFaydBaF"
+    "url": "https://openreview.net/forum?id=yrzFaydBaF",
+    "poster": "https://drive.google.com/file/d/1YgAw2SlPpA6tKCcKyrpGZUAZZsh5GSKV/view"
   },
   {
     "track": "proceedings-poster",
     "title": "From Mutation to Medication: Characterizing Failures of Clinical LLMs to Respect Genomic Resistance",
     "authors": "Negin Ashrafi, Roxana Daneshjou",
-    "url": "https://openreview.net/forum?id=oNruheGPW0"
+    "url": "https://openreview.net/forum?id=oNruheGPW0",
+    "poster": "https://drive.google.com/file/d/10qkgoTNap2Gzu1wMxOs1pnlJ7zvaR0rH/view"
   },
   {
     "track": "proceedings-poster",
@@ -715,7 +757,8 @@
     "track": "proceedings-poster",
     "title": "MATRI: Building and Evaluating a Safety-Aware Multilingual Maternal Health Assistant",
     "authors": "Smriti Jha, Vidhi Jain, Jianyu Xu, Grace Liu, Sowmya Ramesh, Jitender Nagpal, Gretchen Chapman, Anamika Sinha, Rubiya Bano, Ben Bellows, Siddhartha Goyal, Aarti Singh, Bryan Wilder",
-    "url": "https://openreview.net/forum?id=GEkrvBSYh3"
+    "url": "https://openreview.net/forum?id=GEkrvBSYh3",
+    "poster": "https://drive.google.com/file/d/1_X92220bxHsoIhtxEFRFPF8Rcva7M0ZS/view"
   },
   {
     "track": "proceedings-poster",
@@ -727,7 +770,8 @@
     "track": "proceedings-poster",
     "title": "Prior-Conditioned Report Generators Hallucinate Temporal Change: A Direction-Aware Metric and a Decoupled Remedy",
     "authors": "Yan-Hong Chen, Yun-Chieh Tsai, Po-Chih Kuo",
-    "url": "https://openreview.net/forum?id=VD2TmaO6Vy"
+    "url": "https://openreview.net/forum?id=VD2TmaO6Vy",
+    "poster": "https://drive.google.com/file/d/1LKgGIBYLhywPE4CEAZpdXjGaMpAiWQkc/view"
   },
   {
     "track": "findings-poster",
@@ -745,13 +789,15 @@
     "track": "proceedings-poster",
     "title": "Verifiable by Construction: How Well Do LLMs Substantiate Their Clinical Claims with Verbatim Quotes?",
     "authors": "Jiashuo Zhang, Yuling Chen, Yvonne Commodore-Mensah, Michael Oberst",
-    "url": "https://openreview.net/forum?id=8UxaLq6EJt"
+    "url": "https://openreview.net/forum?id=8UxaLq6EJt",
+    "poster": "https://drive.google.com/file/d/1R9H7OkQsacfF2KjamBNHBQxzumz_eIj4/view"
   },
   {
     "track": "findings-poster",
     "title": "Beyond Edit Rates: A Framework for Evaluating Clinical Safety in AI-Assisted Patient Messaging",
     "authors": "Rumana Rashid, RuiJun Chen, David C Whitehead, Tony Yue Sun, Cynthia Liu, Bennett Mountain, Rishi Khakhkhar, Muthu Alagappan, Cian Owen Hughes, Hashem E. Zikry",
-    "url": "https://openreview.net/forum?id=zUQcmeFioa"
+    "url": "https://openreview.net/forum?id=zUQcmeFioa",
+    "poster": "https://drive.google.com/file/d/1QjZs4p_TqlCJlP3kBQoqMotyD_00eFHW/view"
   },
   {
     "track": "proceedings-poster",
@@ -763,7 +809,8 @@
     "track": "proceedings-spotlight",
     "title": "AG-JEPA: Anatomically Guided Joint Embedding Predictive Architecture for Neurodegenerative Representation Learning",
     "authors": "Azad Singh, Ayantika Das, Amog Rao, Aiman Farooq, Anirban Porya, Ananya Shukla, Sowbhagya Suresh, Srinivasan Iyengar, Mohit Jain, Mercy Prasanna Ranjit",
-    "url": "https://openreview.net/forum?id=IC0Psh3D5s"
+    "url": "https://openreview.net/forum?id=IC0Psh3D5s",
+    "poster": "https://drive.google.com/file/d/13nEVPU35c6ZewDUwNAwCmH3k9gkGPa5A/view"
   },
   {
     "track": "proceedings-poster",
@@ -781,7 +828,8 @@
     "track": "proceedings-poster",
     "title": "Discharge Summary Generation Is Not Just Summarization: A Reality Check for Evaluation",
     "authors": "Radhika Dua, Frederick Wolff, Kyunghyun Cho, Eric Karl Oermann",
-    "url": "https://openreview.net/forum?id=kJy9k8nxyi"
+    "url": "https://openreview.net/forum?id=kJy9k8nxyi",
+    "poster": "https://drive.google.com/file/d/15yDpsd1jnwfNIDmYVTfBAFT2XYB2i2BZ/view"
   },
   {
     "track": "findings-poster",
@@ -793,7 +841,8 @@
     "track": "proceedings-poster",
     "title": "MedMAP: A Medically Grounded Multi-Modal Benchmark for Modality-Asymmetric Privacy",
     "authors": "Kaushik Ningappa Doddamani, Karthick Krishna Mahendran, Janardhan Kulkarni, Abhradeep Guha Thakurta, Saurav Prakash, Krishna Pillutla",
-    "url": "https://openreview.net/forum?id=C0sOMV0dmh"
+    "url": "https://openreview.net/forum?id=C0sOMV0dmh",
+    "poster": "https://drive.google.com/file/d/1JZlg6M6O0i7WhRg1VRDVJm64Ca6YrLC9/view"
   },
   {
     "track": "proceedings-poster",
@@ -817,7 +866,8 @@
     "track": "proceedings-poster",
     "title": "Outbreak Onset and Outbreak Continuation Are Not the Same Prediction Problem: A Public-Data Benchmark for Four Mosquito-Borne Diseases in 645 Municipalities",
     "authors": "Lázaro Pereira Vinaud Neto, marcia regina martins martinez corso, Luisa Paseto, Marina Carvalho Arruda Barreto, Andre Carlos Ponce de Leon Ferreira De Carvalho",
-    "url": "https://openreview.net/forum?id=SZczqDQzos"
+    "url": "https://openreview.net/forum?id=SZczqDQzos",
+    "poster": "https://drive.google.com/file/d/17EoCk0iMl1swarHLngwMkcikBxpf1H4B/view"
   },
   {
     "track": "findings-poster",
@@ -829,7 +879,8 @@
     "track": "proceedings-poster",
     "title": "Representation Before Training: A Practical Benchmark for Generative Medical Event Model Tokenization",
     "authors": "Inhyeok Lee, Luke Solo, Michael C. Burkhart, Bashar Ramadan, Sahil Sethi, Sarah Jabbour, William F Parker, Brett Beaulieu-Jones",
-    "url": "https://openreview.net/forum?id=pqjYWpU5MX"
+    "url": "https://openreview.net/forum?id=pqjYWpU5MX",
+    "poster": "https://drive.google.com/file/d/1_b38UObC6f1tZ3-VUVnDtSg16qrbmMht/view"
   },
   {
     "track": "proceedings-poster",
@@ -841,7 +892,8 @@
     "track": "proceedings-poster",
     "title": "The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding",
     "authors": "Moonseong Jeong, Prateek Anand, Simon A. Lee, Sungjoo Han, Zhengtong Liu, Sriram Sankararaman",
-    "url": "https://openreview.net/forum?id=icuB1d7to4"
+    "url": "https://openreview.net/forum?id=icuB1d7to4",
+    "poster": "https://drive.google.com/file/d/1HEroyopb8mLWa08knDpnO5b7GX74TQNT/view"
   },
   {
     "track": "findings-poster",
@@ -853,7 +905,8 @@
     "track": "proceedings-poster",
     "title": "Short Turns, Silent Misses: Evaluating Frustration Detection on Deployed Clinical Voice-Agent Calls",
     "authors": "Annika Michael, Zachary Ellis, Yuxiang Zhou, Yajie Vera He, Samuel Thio, Spencer Hazel, Jared Joselowitz",
-    "url": "https://openreview.net/forum?id=HfbrNQT75z"
+    "url": "https://openreview.net/forum?id=HfbrNQT75z",
+    "poster": "https://drive.google.com/file/d/1MFOV_85TlZu5neuZo5wblYI0oVr4CfvI/view"
   },
   {
     "track": "findings-poster",
@@ -865,13 +918,15 @@
     "track": "proceedings-poster",
     "title": "A Concept Bottleneck Is Only as Faithful as Its Concepts: Auditing Explanation Faithfulness in Dermatology AI Across SkinTones",
     "authors": "Shuaibu Shehu, Mohammed Safiya, Wenqian Ye, Raheem qudus oriyomi",
-    "url": "https://openreview.net/forum?id=vmJcoiF8bi"
+    "url": "https://openreview.net/forum?id=vmJcoiF8bi",
+    "poster": "https://drive.google.com/file/d/1Nn45czkw2YWh_b798X3PDbTsIm2BfuWr/view"
   },
   {
     "track": "proceedings-poster",
     "title": "The Shape of Sycophancy: Multimodal Fingerprints of Frontier Models in Dermatoscopic Diagnosis",
     "authors": "Taeil Matthew Kim, Romain Hardy, Christine Yang Zhou, Pranav Rajpurkar",
-    "url": "https://openreview.net/forum?id=mmWbXpIHE6"
+    "url": "https://openreview.net/forum?id=mmWbXpIHE6",
+    "poster": "https://drive.google.com/file/d/1m3crtDmLxviDx2mwlJQzeIEZmfE4r97L/view"
   },
   {
     "track": "proceedings-poster",
@@ -907,7 +962,8 @@
     "track": "proceedings-poster",
     "title": "Censoring-Aware Conformal Prediction for Drug–Target Binding Affinity",
     "authors": "Aziz Muammer Çetiner, Kolawole John Adebayo",
-    "url": "https://openreview.net/forum?id=MyhCrwmZgK"
+    "url": "https://openreview.net/forum?id=MyhCrwmZgK",
+    "poster": "https://drive.google.com/file/d/1Et3DXgnmMgY-6smP-vfevNqGqbbpG0uu/view"
   },
   {
     "track": "proceedings-poster",
@@ -925,13 +981,15 @@
     "track": "findings-poster",
     "title": "Learning Contributors to Mental Health Challenges with Causality-Inspired Contextual Attention",
     "authors": "Yusif Ibrahimov, Tarique Anwar, Tommy Yuan, Siân McLean, Matthew Fuller-Tyszkiewicz, Hannah Jarman, Mahammad Taghizada, Turan Mutallimov, Rachel Rodgers",
-    "url": "https://openreview.net/forum?id=YSdCcLtzXt"
+    "url": "https://openreview.net/forum?id=YSdCcLtzXt",
+    "poster": "https://drive.google.com/file/d/1pd-x4tzXJe1DvYg6Ma0Ir9cheiBV_sB3/view"
   },
   {
     "track": "findings-poster",
     "title": "Population-Aware Contrastive Channel Embeddings for Intracranial EEG",
     "authors": "Keshav Balaji, Shivashriganesh P. Mahato, Divyansha Lachi, Eva L Dyer",
-    "url": "https://openreview.net/forum?id=SbI1QXoDoK"
+    "url": "https://openreview.net/forum?id=SbI1QXoDoK",
+    "poster": "https://drive.google.com/file/d/1V_GwwCI_VLt1D0IKuXp47iq5lSM9XUjj/view"
   },
   {
     "track": "proceedings-poster",
@@ -943,7 +1001,8 @@
     "track": "findings-poster",
     "title": "Auditing and Enforcing Calendar-Shift Invariance in Clinical Prediction Models",
     "authors": "Wenhao Maxwell Ren, Everest Yang, Valarie Tran, Igor Shuryak",
-    "url": "https://openreview.net/forum?id=6mEXj4Ygrk"
+    "url": "https://openreview.net/forum?id=6mEXj4Ygrk",
+    "poster": "https://drive.google.com/file/d/1eaTO2ABsP9FOCZcUVSE3YsJ5o6u2EOvv/view"
   },
   {
     "track": "proceedings-poster",
@@ -954,7 +1013,8 @@
   {
     "track": "findings-poster",
     "title": "Select-then-Knock: A Multi-Split Pipeline for High-Dimensional Biomarker Nomination",
-    "authors": "Ronen Nir, Gal Keinan"
+    "authors": "Ronen Nir, Gal Keinan",
+    "poster": "https://drive.google.com/file/d/1pPROYrtj48nnV4oYErfUEvdfYPZv-OCL/view"
   },
   {
     "track": "findings-poster",
