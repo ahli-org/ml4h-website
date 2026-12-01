@@ -60,7 +60,7 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
           <li><span class="sched-talk-title">From Low- to High-Fidelity Chromatin Contact Maps with Hierarchical Graphs</span><span class="sched-talk-who">Albert Hung</span></li>
           <li><span class="sched-talk-title">Selective Linkage Precision for Released Medical Vision-Language Models</span><span class="sched-talk-who">Soroosh Tayebi Arasteh</span></li>
           <li><span class="sched-talk-title">AG-JEPA: Anatomically Guided Joint Embedding Predictive Architecture for Neurodegenerative Representation Learning</span><span class="sched-talk-who">Mercy Prasanna Ranjit</span></li>
-          <li><span class="sched-talk-title">OmitEHR: Scalable Omission Detection in LLM-Generated Clinical Summaries</span><span class="sched-talk-who">Bridget Lin and Rayn Welch</span></li>
+          <li><span class="sched-talk-title">OmitEHR: Scalable Omission Detection in LLM-Generated Clinical Summaries</span><span class="sched-talk-who">Bridget Lin and Ryan Welch</span></li>
           <li><span class="sched-talk-title">Views on Race, Ethnicity, and Algorithmic Reform in Medicine: A Multinational Opt-In Survey</span><span class="sched-talk-who">Amin Adibi</span></li>
         </ol>
         </td>
