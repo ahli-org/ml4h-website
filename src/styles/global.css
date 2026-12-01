@@ -849,6 +849,9 @@ a:hover { color: var(--teal); }
   display: block; color: var(--blue); font-weight: 700; font-size: .9rem; margin-top: .2rem;
 }
 .sched-what .sched-who a { color: inherit; }
+.sched-what .sched-title {
+  display: block; font-style: italic; font-size: .9rem; line-height: 1.4; margin-top: .15rem;
+}
 .sched-what .sched-who a:hover { color: var(--teal); }
 .sched-room {
   white-space: nowrap; color: var(--ink-faint); width: 8rem; font-size: .88rem;

@@ -31,7 +31,7 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
       <tr>
         <td class="sched-time">9:10 AM</td>
         <td class="sched-dur">50 min</td>
-        <td class="sched-what">Keynote 1<span class="sched-who"><a href="../speakers/#benjamin-glicksberg">Benjamin Glicksberg</a></span><span class="sched-sub">40 min talk + 10 min Q&amp;A</span></td>
+        <td class="sched-what">Keynote 1<span class="sched-who"><a href="../speakers/#benjamin-glicksberg">Benjamin Glicksberg</a></span><span class="sched-title">Breaking the Fidelity Ceiling with Audiovisual AI</span><span class="sched-sub">40 min talk + 10 min Q&amp;A</span></td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
       <tr>
@@ -43,13 +43,13 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
       <tr>
         <td class="sched-time">10:20 AM</td>
         <td class="sched-dur">20 min</td>
-        <td class="sched-what">Perspective Talk<span class="sched-who"><a href="../speakers/#flora-salim">Flora Salim</a></span></td>
+        <td class="sched-what">Perspective Talk<span class="sched-who"><a href="../speakers/#karin-verspoor">Karin Verspoor</a></span><span class="sched-title">Clinically-aware foundation models: Why we need them and why we don’t have them yet</span></td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
       <tr>
         <td class="sched-time">10:40 AM</td>
         <td class="sched-dur">50 min</td>
-        <td class="sched-what">Keynote 2<span class="sched-who"><a href="../speakers/#adam-dunn">Adam Dunn</a></span><span class="sched-sub">40 min talk + 10 min Q&amp;A</span></td>
+        <td class="sched-what">Keynote 2<span class="sched-who"><a href="../speakers/#adam-dunn">Adam Dunn</a></span><span class="sched-title">Measuring what is important for AI systems in clinical practice; from development to deployment and beyond</span><span class="sched-sub">40 min talk + 10 min Q&amp;A</span></td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
       <tr>
@@ -95,12 +95,6 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
         <td class="sched-dur">1 hr</td>
         <td class="sched-what">Poster Session 1</td>
         <td class="sched-room">Ionic</td>
-      </tr>
-      <tr>
-        <td class="sched-time">4:20 PM</td>
-        <td class="sched-dur">20 min</td>
-        <td class="sched-what">Closing Remarks</td>
-        <td class="sched-room">Banquet Hall</td>
       </tr>
     </tbody>
   </table>
@@ -160,13 +154,13 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
       <tr>
         <td class="sched-time">11:30 AM</td>
         <td class="sched-dur">50 min</td>
-        <td class="sched-what">Keynote 3<span class="sched-who"><a href="../speakers/#robert-korom">Robert Korom</a></span><span class="sched-sub">40 min talk + 10 min Q&amp;A</span></td>
+        <td class="sched-what">Keynote 3<span class="sched-who"><a href="../speakers/#robert-korom">Robert Korom</a></span><span class="sched-title">The next frontier: Human-AI interaction to improve health outcomes</span><span class="sched-sub">40 min talk + 10 min Q&amp;A</span></td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
       <tr>
         <td class="sched-time">12:20 PM</td>
         <td class="sched-dur">20 min</td>
-        <td class="sched-what">Perspective Talk<span class="sched-who"><a href="../speakers/#karin-verspoor">Karin Verspoor</a></span></td>
+        <td class="sched-what">Perspective Talk<span class="sched-who"><a href="../speakers/#flora-salim">Flora Salim</a></span><span class="sched-title">Wearables as Sentinels: Connecting Personal Sensing with Infectious Disease Spread Modelling and Public Health</span></td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
       <tr>
@@ -215,7 +209,7 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
       <tr>
         <td class="sched-time">4:30 PM</td>
         <td class="sched-dur">50 min</td>
-        <td class="sched-what">Keynote 4<span class="sched-who"><a href="../speakers/#jean-feng">Jean Feng</a></span><span class="sched-sub">40 min talk + 10 min Q&amp;A</span></td>
+        <td class="sched-what">Keynote 4<span class="sched-who"><a href="../speakers/#jean-feng">Jean Feng</a></span><span class="sched-title">The Role of AI in Supporting the Full Lifecycle of Hospital Quality Improvement</span><span class="sched-sub">40 min talk + 10 min Q&amp;A</span></td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
       <tr>

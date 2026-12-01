@@ -1056,5 +1056,12 @@
     "track": "demo",
     "title": "Building the observability layer for medical AI with MedLog",
     "authors": "Isaac S. Kohane, Ayush Noori, Aaron Boussina, Karandeep Singh, David A. Clifton, Pablo A. Lorenzatto, Audrey Kwan, Marinka Zitnik"
+  },
+  {
+    "track": "proceedings-poster",
+    "title": "Atlas Matters: Edge Quadratics for Consistent Brain Connectivity Prediction",
+    "authors": "Sai Karthik Navuluru, Surbhi Kumar, Lakshman Tamil, Baris Coskunuzer",
+    "url": "https://openreview.net/forum?id=tGyGhawpSA",
+    "poster": "https://drive.google.com/file/d/1JnrVq_5diNKa5ho_2l3De4eLe7W5bmkY/view"
   }
 ]
