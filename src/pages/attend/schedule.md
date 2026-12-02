@@ -125,7 +125,7 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
       <tr>
         <td class="sched-time">9:05 AM</td>
         <td class="sched-dur">50 min</td>
-        <td class="sched-what">Fireside Chat: Career/Mentorship Panel<span class="sched-who">Scott Fleming, Mike Schaekermann</span></td>
+        <td class="sched-what">Fireside Chat: Career/Mentorship Panel<span class="sched-who">Scott Fleming, Mike Schaekermann, Jason Fries</span></td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
       <tr>
