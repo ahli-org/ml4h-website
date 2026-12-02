@@ -1,4 +1,4 @@
-# ML4H 2026 Symposium — website
+# ML4H 2026 Symposium website
 
 Website for the **6th ML4H Symposium (Machine Learning for Health)**, built with
 [Astro](https://astro.build). It is a **static site**: the build produces plain
