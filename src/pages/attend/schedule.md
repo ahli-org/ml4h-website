@@ -218,6 +218,12 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
         <td class="sched-what">Closing Remarks</td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
+      <tr>
+        <td class="sched-time">5:30 PM</td>
+        <td class="sched-dur">1 hr 30 min</td>
+        <td class="sched-what">Evening Social<span class="sched-sub"><a href="https://ahli.cc/ml4h26-day2social/" target="_blank" rel="noopener noreferrer">RSVP here</a></span></td>
+        <td class="sched-room">Marble Foyer</td>
+      </tr>
     </tbody>
   </table>
 </div>
