@@ -43,7 +43,7 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
       <tr>
         <td class="sched-time">10:20 AM</td>
         <td class="sched-dur">20 min</td>
-        <td class="sched-what">Perspective Talk<span class="sched-who"><a href="../speakers/#karin-verspoor">Karin Verspoor</a></span><span class="sched-title">Clinically-aware foundation models: Why we need them and why we don’t have them yet</span></td>
+        <td class="sched-what">Perspective Talk<span class="sched-who"><a href="../speakers/#flora-salim">Flora Salim</a></span><span class="sched-title">Wearables as Sentinels: Connecting Personal Sensing with Infectious Disease Spread Modelling and Public Health</span></td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
       <tr>
@@ -160,7 +160,7 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
       <tr>
         <td class="sched-time">12:20 PM</td>
         <td class="sched-dur">20 min</td>
-        <td class="sched-what">Perspective Talk<span class="sched-who"><a href="../speakers/#flora-salim">Flora Salim</a></span><span class="sched-title">Wearables as Sentinels: Connecting Personal Sensing with Infectious Disease Spread Modelling and Public Health</span></td>
+        <td class="sched-what">Perspective Talk<span class="sched-who"><a href="../speakers/#karin-verspoor">Karin Verspoor</a></span><span class="sched-title">Clinically-aware foundation models: Why we need them and why we don’t have them yet</span></td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
       <tr>
