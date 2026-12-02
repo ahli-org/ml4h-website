@@ -290,6 +290,12 @@ a:hover { color: var(--teal); }
   font-size: clamp(2rem, 4.4vw, 3.05rem);
   line-height: 1.08; letter-spacing: -0.01em;
 }
+.hero-subtitle {
+  margin-top: .55rem;
+  font-family: var(--serif); font-style: italic;
+  font-size: clamp(.95rem, 1.5vw, 1.12rem);
+  color: rgba(255,255,255,.9);
+}
 .hero-lead {
   margin-top: 1.05rem; max-width: 34rem;
   font-size: 1.12rem; color: rgba(255,255,255,.88);
