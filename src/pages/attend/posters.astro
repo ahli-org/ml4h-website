@@ -38,7 +38,7 @@ const offsets = sections.map((_, i) => sections.slice(0, i).reduce((n, s) => n +
   />
 
   <section class="section">
-    <div class="wrap wrap--wide">
+    <div class="wrap wrap--xwide">
       <p class="pg-note">
         Looking for the full list? See all <a href={url('attend/accepted-papers')}>accepted papers</a>.
       </p>
@@ -57,7 +57,7 @@ const offsets = sections.map((_, i) => sections.slice(0, i).reduce((n, s) => n +
 
   {sections.map((s, si) => (
   <section class="section pg-section" id={s.id}>
-    <div class="wrap wrap--wide">
+    <div class="wrap wrap--xwide">
       <p class="eyebrow">{s.eyebrow}</p>
       <h2>{s.title}</h2>
       <ul class="pg-grid">
@@ -123,7 +123,7 @@ const offsets = sections.map((_, i) => sections.slice(0, i).reduce((n, s) => n +
 
   .pg-grid {
     list-style: none; padding: 0; margin: 1.25rem 0 0;
-    /* ~13rem min card: 4 across on wide desktops, 3 on laptops/tablets; phones get 2 (below). */
+    /* ~13rem min card in the 84rem xwide column: 5 across on wide desktops, fewer as it narrows; phones get 2 (below). */
     display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
   }
   .pg-card {
