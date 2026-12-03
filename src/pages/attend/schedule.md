@@ -93,7 +93,7 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
       <tr>
         <td class="sched-time">3:20 PM</td>
         <td class="sched-dur">1 hr</td>
-        <td class="sched-what">Poster Session 1</td>
+        <td class="sched-what">Poster Session 1<span class="sched-sub"><a href="https://docs.google.com/spreadsheets/d/13q9oUtmPjraLbHqAz8llRpVbEB5GRwlZyautGeDqCys/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Poster session assignments</a></span></td>
         <td class="sched-room">Ionic</td>
       </tr>
     </tbody>
@@ -197,13 +197,13 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
       <tr>
         <td class="sched-time">3:10 PM</td>
         <td class="sched-dur">1 hr</td>
-        <td class="sched-what">Poster Session 2</td>
+        <td class="sched-what">Poster Session 2<span class="sched-sub"><a href="https://docs.google.com/spreadsheets/d/13q9oUtmPjraLbHqAz8llRpVbEB5GRwlZyautGeDqCys/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Poster session assignments</a></span></td>
         <td class="sched-room">Ionic</td>
       </tr>
       <tr>
         <td class="sched-time">4:10 PM</td>
         <td class="sched-dur">20 min</td>
-        <td class="sched-what">Perspective Talk</td>
+        <td class="sched-what">Perspective Talk<span class="sched-who">Hoifung Poon</span></td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
       <tr>

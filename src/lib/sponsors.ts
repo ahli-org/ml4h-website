@@ -33,8 +33,9 @@ export const SPONSOR_TIERS: SponsorTier[] = [
     tier: 'silver',
     label: 'Silver',
     sponsors: [
-      { name: 'ADIA Lab', url: 'https://www.adialab.ae/', logo: 'logos/adia.png' },
+      { name: 'The University of Sydney', url: 'https://www.sydney.edu.au/', logo: 'logos/university-of-sydney.png' },
       { name: 'Sprinter Health', url: 'https://www.sprinterhealth.com/', logo: 'logos/sprinter-health-logo-wordmark.svg' },
+      { name: 'ADIA Lab', url: 'https://www.adialab.ae/', logo: 'logos/adia.png' },
     ],
   },
 ];

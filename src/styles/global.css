@@ -627,6 +627,7 @@ a:hover { color: var(--teal); }
 }
 .sponsor-tier--diamond .sponsor-logo { max-width: min(24rem, 100%); max-height: 6.5rem; }
 .sponsor-tier--gold    .sponsor-logo { max-width: min(19rem, 100%); max-height: 6rem; }
+.sponsor-logo[src$="university-of-sydney.png"] { max-height: 5rem; }
 .sponsor-name { font-family: var(--serif); font-weight: 600; font-size: 1.3rem; color: var(--ink); }
 .sponsor-card p { margin: 1rem 0 0; font-size: .95rem; color: var(--ink-soft); }
 
