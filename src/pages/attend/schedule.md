@@ -131,12 +131,7 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
       <tr>
         <td class="sched-time">9:55 AM</td>
         <td class="sched-dur">20 min</td>
-        <td class="sched-what">Spotlight Demos
-        <ol class="sched-talks">
-          <li><span class="sched-talk-title">Building the observability layer for medical AI with MedLog</span><span class="sched-talk-who">Ayush Noori</span></li>
-          <li><span class="sched-talk-title">Ocular: A Smartphone-Microscopy AI Assistant for Point-of-Care Malaria Diagnosis</span><span class="sched-talk-who">Solomon Nsumba</span></li>
-        </ol>
-        </td>
+        <td class="sched-what">Perspective Talk<span class="sched-who">Hoifung Poon</span><span class="sched-title">Toward Virtual Patient: AI for Accelerating Biomedical Discovery</span></td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
       <tr>
@@ -203,7 +198,12 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
       <tr>
         <td class="sched-time">4:10 PM</td>
         <td class="sched-dur">20 min</td>
-        <td class="sched-what">Perspective Talk<span class="sched-who">Hoifung Poon</span></td>
+        <td class="sched-what">Spotlight Demos
+        <ol class="sched-talks">
+          <li><span class="sched-talk-title">Building the observability layer for medical AI with MedLog</span><span class="sched-talk-who">Ayush Noori</span></li>
+          <li><span class="sched-talk-title">Ocular: A Smartphone-Microscopy AI Assistant for Point-of-Care Malaria Diagnosis</span><span class="sched-talk-who">Solomon Nsumba</span></li>
+        </ol>
+        </td>
         <td class="sched-room">Banquet Hall</td>
       </tr>
       <tr>
