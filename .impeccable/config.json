@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "src/pages/attend/posters.astro"
+        ],
+        "createdAt": "2026-12-05T19:58:34.045Z",
+        "reason": "Claude triage: #pg-dialog-img is the poster lightbox; its src is set by JS when a poster is opened"
+      }
+    ]
+  }
+}

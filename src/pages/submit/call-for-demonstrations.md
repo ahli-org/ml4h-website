@@ -99,7 +99,7 @@ All submissions will undergo a review process by the ML4H Demo Review Committee 
 
 ## Registration Information
 
-To promote community interaction, at least one presenting author of each accepted demonstration must register for and attend the in-person event. Register at [ahli.cc/ml4h26-register-post](https://ahli.cc/ml4h26-register-post/) by November 24, 2026.
+To promote community interaction, at least one presenting author of each accepted demonstration must register for and attend the in-person event. Registration is now closed.
 
 ## Contact Us
 

@@ -345,7 +345,7 @@ which governs how submission and review data may be used for operational purpose
 ## Registration Requirement
 
 To promote community interaction, at least one presenting author of accepted works must register for
-the event. Register at [ahli.cc/ml4h26-register-post](https://ahli.cc/ml4h26-register-post/) by November 24, 2026.
+the event. Registration is now closed.
 
 ## Contact Us
 
