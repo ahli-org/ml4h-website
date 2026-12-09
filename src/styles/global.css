@@ -265,6 +265,15 @@ a:hover { color: var(--teal); }
 .review-notice code { background: rgba(0,0,0,.06); padding: .05rem .3rem; border-radius: 4px; font-size: .9em; }
 .review-notice-foot { font-size: .85rem; color: #7a6a2a; margin-bottom: 0; }
 
+/* Archived-snapshot banner (ArchiveNotice.astro, only in `npm run archive` builds). */
+.archive-notice {
+  background: var(--paper-2); border-bottom: 1px solid var(--line);
+  padding: .7rem 1.5rem; font-size: .88rem; color: var(--ink-soft);
+}
+.archive-notice p { margin: 0; }
+.archive-notice strong { color: var(--ink); }
+.archive-notice a { font-weight: 600; white-space: nowrap; }
+
 /* ---- Hero / page banner -------------------------------------------------- */
 .hero {
   position: relative; overflow: hidden;

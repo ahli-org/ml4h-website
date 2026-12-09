@@ -2,7 +2,8 @@
 import { defineConfig } from 'astro/config';
 
 /** @type {string} */
-const BASE = '/';
+// ARCHIVE_BASE is set by scripts/archive.mjs to build a snapshot under /past-events/<year>/.
+const BASE = process.env.ARCHIVE_BASE || '/';
 
 function remarkBaseUrl() {
   const prefix = BASE === '/' ? '' : BASE.replace(/\/$/, '');

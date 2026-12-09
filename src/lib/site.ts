@@ -14,6 +14,11 @@ export function currentKey(pathname: string): string {
 
 export const REVIEW_MODE = false;
 
+// True only when building an archived snapshot (npm run archive). Shows the
+// "archived site" banner on every page. Never set this by hand.
+export const ARCHIVE_MODE = import.meta.env.PUBLIC_ARCHIVE === 'true';
+export const LIVE_SITE_URL = 'https://ml4h.ahli.cc/';
+
 export const SITE = {
   name: '6th ML4H Symposium',
   shortName: 'ML4H',

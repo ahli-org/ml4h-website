@@ -64,6 +64,26 @@ and add a `CNAME` file in `public/`.
 
 ---
 
+## Archiving a year's site
+
+Once an event is over and its site is final, snapshot it before editing for
+the next year:
+
+```bash
+npm run archive          # year read from SITE.year in src/lib/site.ts
+```
+
+This builds the site under `/past-events/<year>/` with an "Archived site"
+banner and copies it into `public/past-events/<year>/`, next to the earlier
+years. Then add the year to `symposia` in `src/pages/about/past-events.astro`
+with `website: '/past-events/<year>/'`. The snapshot is plain static HTML:
+later edits to `src/` do not change it.
+
+To preview an archive locally use `npm run build && npm run preview` — the dev
+server does not serve folder URLs such as `/past-events/2026/`.
+
+---
+
 ## Editing content
 
 | To change… | Edit… |

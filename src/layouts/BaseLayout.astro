@@ -2,7 +2,8 @@
 import '../styles/global.css';
 import Sidebar from '../components/Sidebar.astro';
 import ReviewNotice from '../components/ReviewNotice.astro';
-import { SITE, url, REVIEW_MODE } from '../lib/site';
+import ArchiveNotice from '../components/ArchiveNotice.astro';
+import { SITE, url, REVIEW_MODE, ARCHIVE_MODE } from '../lib/site';
 
 interface Props {
   title: string;
@@ -52,6 +53,7 @@ const year = new Date().getFullYear();
     <Sidebar />
 
     <main id="main" class="content">
+      {ARCHIVE_MODE && <ArchiveNotice />}
       {REVIEW_MODE && <ReviewNotice />}
       <slot />
 

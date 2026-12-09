@@ -1,0 +1,12 @@
+---
+// Shown on every page of an archived snapshot (public/past-events/<year>/).
+// Only rendered when ARCHIVE_MODE is true, i.e. during `npm run archive`.
+import { SITE, LIVE_SITE_URL } from '../lib/site';
+---
+<aside class="archive-notice" role="note" aria-label="Archived site">
+  <p>
+    <strong>Archived site.</strong> You are viewing the {SITE.name} website
+    ({SITE.location}, {SITE.dates}), preserved as it was after the event.
+    <a href={LIVE_SITE_URL}>Go to the current ML4H website →</a>
+  </p>
+</aside>
