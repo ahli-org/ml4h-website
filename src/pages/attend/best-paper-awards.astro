@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Hero from '../../components/Hero.astro';
+import papers from '../../data/accepted-papers.json';
+import { url } from '../../lib/site';
+
+// Winners are the papers tagged "award": "best-paper" in src/data/accepted-papers.json.
+// Titles, authors, and links come from that file, so edit them there.
+type Paper = { track: string; title: string; authors: string; url?: string; poster?: string; award?: string };
+
+const winners = (papers as Paper[])
+  .filter((p) => p.award === 'best-paper')
+  .sort((a, b) => a.title.localeCompare(b.title));
+const sections = [
+  { id: 'proceedings', title: 'Proceedings Track', eyebrow: 'Archival', papers: winners.filter((p) => p.track.startsWith('proceedings')) },
+  { id: 'findings', title: 'Findings Track', eyebrow: 'Non-archival', papers: winners.filter((p) => p.track.startsWith('findings')) },
+].filter((s) => s.papers.length > 0);
+---
+<BaseLayout title="Best Paper Awards">
+  <Hero
+    eyebrow="Attend · Best Paper Awards"
+    title="Best Paper Awards"
+    lead="Congratulations to the authors of the ML4H 2026 Best Paper Award winners, announced at the closing remarks in Sydney."
+  />
+
+  <section class="section">
+    <div class="wrap">
+      <div class="bp-sponsor">
+        <span>Presented by</span>
+        <a href="https://www.adialab.ae/" target="_blank" rel="noopener noreferrer">
+          <img src={`${import.meta.env.BASE_URL}logos/adia.png`} alt="ADIA Lab" />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {sections.map((s) => (
+    <section class="section" id={s.id}>
+      <div class="wrap">
+        <p class="eyebrow">{s.eyebrow}</p>
+        <h2>{s.title}</h2>
+        <ul class="bp-list">
+          {s.papers.map((p) => (
+            <li class="bp-card">
+              <p class="bp-badge">Best Paper</p>
+              <h3 class="bp-title">
+                {p.url ? <a href={p.url} target="_blank" rel="noopener noreferrer">{p.title}</a> : p.title}
+              </h3>
+              <p class="bp-authors">{p.authors}</p>
+              {(p.url || p.poster) && (
+                <div class="bp-links">
+                  {p.url && <a class="bp-link" href={p.url} target="_blank" rel="noopener noreferrer">Paper</a>}
+                  {p.poster && <a class="bp-link" href={p.poster} target="_blank" rel="noopener noreferrer">Poster</a>}
+                </div>
+              )}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  ))}
+
+  <section class="section">
+    <div class="wrap">
+      <p>See all <a href={url('attend/accepted-papers')}>accepted papers</a> from ML4H 2026.</p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .bp-sponsor { display: flex; align-items: center; gap: 1rem; color: var(--ink-soft); font-weight: 600; }
+  .bp-sponsor img { height: 2.4rem; width: auto; display: block; }
+  .bp-list { list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; gap: 1rem; }
+  .bp-card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 8px; padding: 1.25rem 1.4rem; box-shadow: var(--shadow-sm);
+  }
+  .bp-badge {
+    margin: 0 0 .35rem; font-size: .72rem; font-weight: 700;
+    letter-spacing: .08em; text-transform: uppercase; color: var(--magenta);
+  }
+  .bp-title { margin: 0; font-size: 1.15rem; line-height: 1.35; }
+  .bp-title a { color: var(--ink); text-decoration: none; }
+  .bp-title a:hover { color: var(--blue); text-decoration: underline; }
+  .bp-authors { margin: .45rem 0 0; font-size: .92rem; color: var(--ink-soft); }
+  .bp-links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+  .bp-link {
+    display: inline-block; padding: .25rem .75rem; font-size: .82rem; font-weight: 600;
+    border: 1px solid var(--blue); border-radius: 999px; color: var(--blue); text-decoration: none;
+  }
+  .bp-link:hover { background: var(--blue); color: #fff; }
+</style>

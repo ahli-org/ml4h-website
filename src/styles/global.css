@@ -302,16 +302,10 @@ a:hover { color: var(--teal); }
 }
 .hero--home .hero-inner { padding-top: 4.6rem; padding-bottom: 4.6rem; }
 .date-badge {
-  display: inline-flex; align-items: center; gap: .5rem;
-  margin-bottom: 1.4rem; padding: .4rem .85rem;
-  background: rgba(255,255,255,.10);
-  border: 1px solid rgba(255,255,255,.22);
-  border-radius: 999px;
-  font-size: .82rem; font-weight: 600; letter-spacing: .03em;
-}
-.date-badge::before {
-  content: ''; width: 7px; height: 7px; border-radius: 50%;
-  background: var(--teal-bright);
+  display: block; margin-bottom: 1rem;
+  font-size: .76rem; font-weight: 600;
+  letter-spacing: .19em; text-transform: uppercase;
+  color: rgba(255,255,255,.82);
 }
 /* One-line "latest news" strip just below the hero. */
 .announce-bar { padding-top: 1.6rem; }
@@ -873,6 +867,11 @@ a:hover { color: var(--teal); }
 .sched-what .sched-talks li {
   padding: .4rem 0 .4rem .8rem; border-left: 2px solid var(--line); margin: .3rem 0;
 }
+.sched-what .sched-award {
+  display: inline-block; margin-bottom: .15rem; font-size: .7rem; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--magenta); text-decoration: none;
+}
+.sched-what .sched-award:hover { text-decoration: underline; }
 .sched-what .sched-talk-title { display: block; font-size: .9rem; line-height: 1.4; }
 .sched-what .sched-talk-who {
   display: block; margin-top: .2rem;

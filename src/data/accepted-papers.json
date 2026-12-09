@@ -431,6 +431,7 @@
     "track": "proceedings-spotlight",
     "title": "From Low- to High-Fidelity Chromatin Contact Maps with Hierarchical Graphs",
     "authors": "Albert Hung, Charles Xu, Na Sun, Collin Stultz",
+    "award": "best-paper",
     "url": "https://openreview.net/forum?id=YGD0qxTOtN"
   },
   {
@@ -463,6 +464,7 @@
     "track": "proceedings-spotlight",
     "title": "Distinguishing Extraction Failures and Clinical Discordance with LLM Uncertainty on Radiology Reports",
     "authors": "Jerjes Aguirre-Chavez, Shant Malkasian, Roshun Sankaran, Brendan T. Crabb, Albert Hsiao",
+    "award": "best-paper",
     "url": "https://openreview.net/forum?id=YqnctZG8og",
     "poster": "https://drive.google.com/file/d/11Jnrhz1YoZXzp2puTg8_lifT_H6GVje-/view"
   },
@@ -580,6 +582,7 @@
     "track": "findings-spotlight",
     "title": "Views on Race, Ethnicity, and Algorithmic Reform in Medicine: A Multinational Opt-In Survey",
     "authors": "Amin Adibi, Xingyu Le, Emma Pierson, James Allen Diao, Nazafarin Esfandiari, Chris Carlsten, Mohsen Sadatsafavi",
+    "award": "best-paper",
     "url": "https://openreview.net/forum?id=mf0B7ayKIF",
     "poster": "https://drive.google.com/file/d/1tuQl5Us0WaVrqmyN2ZmtTRMOh8g1vbq9/view"
   },
@@ -856,6 +859,7 @@
     "track": "proceedings-spotlight",
     "title": "OmitEHR: Scalable Omission Detection in LLM-Generated Clinical Summaries",
     "authors": "Bridget Lin, Ryan Welch, Fran Riley, Bobak Seddighzadeh, Margarita Iraklis Pipinos, Kaitlyn A Stoehr, Dimitri Speron, Emma Sage, Sneha S. Jain, Nigam Shah, Emily Alsentzer",
+    "award": "best-paper",
     "url": "https://openreview.net/forum?id=d9GmKn8tm3"
   },
   {

@@ -7,7 +7,7 @@ import { url } from '../../lib/site';
 // OpenReview pages aren't public yet. Flip to true to link each title to its OpenReview page.
 const SHOW_LINKS = true;
 
-type Paper ={ track: string; title: string; authors: string; url?: string; poster?: string };
+type Paper ={ track: string; title: string; authors: string; url?: string; poster?: string; award?: string };
 
 const byTitle = (a: Paper, b: Paper) => a.title.localeCompare(b.title);
 const pick = (...tracks: string[]) =>
@@ -79,6 +79,7 @@ const sections = [
             <li class="resource ap-paper" data-search={`${p.title} ${p.authors}`.toLowerCase()}>
               <div class="resource-main">
                 {s.showTrack && <p class="ap-track">{trackLabel(p.track)} track</p>}
+                {p.award === 'best-paper' && <a class="ap-award" href={url('attend/best-paper-awards')}>Best Paper Award</a>}
                 <p class="ap-title">
                   {SHOW_LINKS && p.url ? <a href={p.url} rel="noopener" target="_blank">{p.title}</a> : p.title}
                 </p>
@@ -120,6 +121,11 @@ const sections = [
     margin: 0 0 .2rem; font-size: .72rem; font-weight: 600;
     letter-spacing: .08em; text-transform: uppercase; color: var(--ink-faint);
   }
+  .ap-award {
+    display: inline-block; margin: 0 0 .3rem; font-size: .72rem; font-weight: 700;
+    letter-spacing: .08em; text-transform: uppercase; color: var(--magenta); text-decoration: none;
+  }
+  .ap-award:hover { text-decoration: underline; }
   .ap-links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .55rem; }
   .ap-link {
     display: inline-block; padding: .25rem .75rem; font-size: .82rem; font-weight: 600;

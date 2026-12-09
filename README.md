@@ -71,6 +71,7 @@ and add a `CNAME` file in `public/`.
 | Symposium name, dates, location, email | `src/lib/site.ts` (the `SITE` object) |
 | Navigation menu | `src/lib/site.ts` (the `NAV` array) |
 | Home page | `src/pages/index.astro` |
+| Home page Register button / announcements | Commented-out templates with formatting rules in `src/pages/index.astro` (registration URL in `SITE.register`) |
 | About, Sponsors, Submit, Attend, Resources overview pages | `src/pages/<section>.astro` |
 | Sub-pages (call for papers, schedule, FAQs, etc.) | `src/pages/<section>/<page>.md` |
 | Organizing committee | `src/pages/about/organizing-committee.astro` |

@@ -57,11 +57,11 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
         <td class="sched-dur">25 min</td>
         <td class="sched-what">Spotlight Talks 1
         <ol class="sched-talks">
-          <li><span class="sched-talk-title">From Low- to High-Fidelity Chromatin Contact Maps with Hierarchical Graphs</span><span class="sched-talk-who">Albert Hung</span></li>
+          <li><a class="sched-award" href="../best-paper-awards/">Best Paper Award</a><span class="sched-talk-title">From Low- to High-Fidelity Chromatin Contact Maps with Hierarchical Graphs</span><span class="sched-talk-who">Albert Hung</span></li>
           <li><span class="sched-talk-title">Selective Linkage Precision for Released Medical Vision-Language Models</span><span class="sched-talk-who">Soroosh Tayebi Arasteh</span></li>
           <li><span class="sched-talk-title">AG-JEPA: Anatomically Guided Joint Embedding Predictive Architecture for Neurodegenerative Representation Learning</span><span class="sched-talk-who">Mercy Prasanna Ranjit</span></li>
-          <li><span class="sched-talk-title">OmitEHR: Scalable Omission Detection in LLM-Generated Clinical Summaries</span><span class="sched-talk-who">Bridget Lin and Ryan Welch</span></li>
-          <li><span class="sched-talk-title">Views on Race, Ethnicity, and Algorithmic Reform in Medicine: A Multinational Opt-In Survey</span><span class="sched-talk-who">Amin Adibi</span></li>
+          <li><a class="sched-award" href="../best-paper-awards/">Best Paper Award</a><span class="sched-talk-title">OmitEHR: Scalable Omission Detection in LLM-Generated Clinical Summaries</span><span class="sched-talk-who">Bridget Lin and Ryan Welch</span></li>
+          <li><a class="sched-award" href="../best-paper-awards/">Best Paper Award</a><span class="sched-talk-title">Views on Race, Ethnicity, and Algorithmic Reform in Medicine: A Multinational Opt-In Survey</span><span class="sched-talk-who">Amin Adibi</span></li>
         </ol>
         </td>
         <td class="sched-room">Banquet Hall</td>
@@ -175,7 +175,7 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
         <td class="sched-dur">20 min</td>
         <td class="sched-what">Spotlight Talks 2
         <ol class="sched-talks">
-          <li><span class="sched-talk-title">Distinguishing Extraction Failures and Clinical Discordance with LLM Uncertainty on Radiology Reports</span></li>
+          <li><a class="sched-award" href="../best-paper-awards/">Best Paper Award</a><span class="sched-talk-title">Distinguishing Extraction Failures and Clinical Discordance with LLM Uncertainty on Radiology Reports</span><span class="sched-talk-who">Shant Malkasian</span></li>
           <li><span class="sched-talk-title">MIMIC-Note-Extract: A Large-Scale Structured Dataset Extracted from MIMIC-IV-Note Discharge Summaries</span><span class="sched-talk-who">Kristian Schwethelm</span></li>
           <li><span class="sched-talk-title">ROUNDS: Source-Framed Diagnostic Revision after Multi-Turn Clinical Evidence</span><span class="sched-talk-who">Jinrui Fang</span></li>
           <li><span class="sched-talk-title">Strategic Feature Selection</span><span class="sched-talk-who">Jivat Neet Kaur</span></li>
@@ -221,7 +221,7 @@ lead: The programme for the two days of ML4H 2026 in Sydney, Australia. All time
       <tr>
         <td class="sched-time">5:30 PM</td>
         <td class="sched-dur">1 hr 30 min</td>
-        <td class="sched-what">Evening Social<span class="sched-sub"><a href="https://ahli.cc/ml4h26-day2social/" target="_blank" rel="noopener noreferrer">RSVP here</a></span></td>
+        <td class="sched-what">Evening Social</td>
         <td class="sched-room">Marble Foyer</td>
       </tr>
     </tbody>
