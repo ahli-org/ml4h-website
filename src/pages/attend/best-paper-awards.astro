@@ -6,11 +6,14 @@ import { url } from '../../lib/site';
 
 // Winners are the papers tagged "award": "best-paper" in src/data/accepted-papers.json.
 // Titles, authors, and links come from that file, so edit them there.
-type Paper = { track: string; title: string; authors: string; url?: string; poster?: string; award?: string };
+type Paper = { track: string; title: string; authors: string; url?: string; poster?: string; award?: string; coFirstAuthors?: string[] };
 
 const winners = (papers as Paper[])
   .filter((p) => p.award === 'best-paper')
   .sort((a, b) => a.title.localeCompare(b.title));
+// Mark co-first authors (listed in "coFirstAuthors" in the JSON) with an asterisk.
+const authorLine = (p: Paper) =>
+  p.authors.split(', ').map((a) => (p.coFirstAuthors?.includes(a) ? `${a}*` : a)).join(', ');
 const sections = [
   { id: 'proceedings', title: 'Proceedings Track', eyebrow: 'Archival', papers: winners.filter((p) => p.track.startsWith('proceedings')) },
   { id: 'findings', title: 'Findings Track', eyebrow: 'Non-archival', papers: winners.filter((p) => p.track.startsWith('findings')) },
@@ -46,7 +49,8 @@ const sections = [
               <h3 class="bp-title">
                 {p.url ? <a href={p.url} target="_blank" rel="noopener noreferrer">{p.title}</a> : p.title}
               </h3>
-              <p class="bp-authors">{p.authors}</p>
+              <p class="bp-authors">{authorLine(p)}</p>
+              {!!p.coFirstAuthors?.length && <p class="bp-authors"><em>* Co-first authors</em></p>}
               {(p.url || p.poster) && (
                 <div class="bp-links">
                   {p.url && <a class="bp-link" href={p.url} target="_blank" rel="noopener noreferrer">Paper</a>}

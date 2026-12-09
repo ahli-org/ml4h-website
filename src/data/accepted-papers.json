@@ -860,6 +860,7 @@
     "title": "OmitEHR: Scalable Omission Detection in LLM-Generated Clinical Summaries",
     "authors": "Bridget Lin, Ryan Welch, Fran Riley, Bobak Seddighzadeh, Margarita Iraklis Pipinos, Kaitlyn A Stoehr, Dimitri Speron, Emma Sage, Sneha S. Jain, Nigam Shah, Emily Alsentzer",
     "award": "best-paper",
+    "coFirstAuthors": ["Bridget Lin", "Ryan Welch"],
     "url": "https://openreview.net/forum?id=d9GmKn8tm3"
   },
   {
